@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Cyber security project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120b24"/><stop offset=".6" stop-color="#2a1450"/><stop offset="1" stop-color="#7b3ff2"/>
+    </linearGradient>
+    <pattern id="hex" width="56" height="48" patternUnits="userSpaceOnUse">
+      <path d="M28 1 54 15v18L28 47 2 33V15Z" fill="none" stroke="#fff" stroke-opacity=".07"/>
+    </pattern>
+    <radialGradient id="g3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c4a4ff" stop-opacity=".8"/><stop offset="1" stop-color="#c4a4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#hex)"/>
+  <circle cx="610" cy="180" r="180" fill="url(#g3)" opacity=".45"/>
+  <g fill="none" stroke="#d9c8ff" stroke-width="2.4" stroke-opacity=".85">
+    <path d="M610 78l96 34v70c0 66-40 108-96 134-56-26-96-68-96-134v-70z"/>
+    <path d="M568 178l30 30 56-62"/>
+  </g>
+  <g fill="#fff">
+    <rect x="56" y="300" width="64" height="6" rx="3" fill="#c4a4ff"/>
+    <text x="56" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">Blockchain &amp;</text>
+    <text x="56" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">Cyber Security</text>
+    <text x="56" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" opacity=".72" letter-spacing="3">TRUST · VERIFY · PROTECT</text>
+  </g>
+</svg>

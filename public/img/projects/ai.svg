@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Artificial intelligence project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101B35"/><stop offset=".55" stop-color="#1b2c5c"/><stop offset="1" stop-color="#315EFB"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#16C8D8" stop-opacity=".9"/><stop offset="1" stop-color="#16C8D8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <circle cx="620" cy="130" r="190" fill="url(#glow)" opacity=".55"/>
+  <g stroke="#16C8D8" stroke-opacity=".55" fill="none" stroke-width="2">
+    <circle cx="600" cy="160" r="46"/><circle cx="600" cy="160" r="88"/><circle cx="600" cy="160" r="130"/>
+    <path d="M600 30v260M470 160h260M508 68l184 184M692 68L508 252"/>
+  </g>
+  <g fill="#16C8D8">
+    <circle cx="600" cy="160" r="12"/><circle cx="600" cy="72" r="6"/><circle cx="688" cy="160" r="6"/>
+    <circle cx="600" cy="248" r="6"/><circle cx="512" cy="160" r="6"/>
+  </g>
+  <g fill="#fff" opacity=".92">
+    <rect x="56" y="300" width="64" height="6" rx="3" fill="#16C8D8"/>
+    <text x="56" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">AI &amp; Deep</text>
+    <text x="56" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">Learning</text>
+    <text x="56" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" opacity=".7" letter-spacing="3">NEURAL NETWORKS · VISION · NLP</text>
+  </g>
+</svg>

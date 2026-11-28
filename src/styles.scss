@@ -1,0 +1,8 @@
+/* Global stylesheet entry point.
+   Partials live in src/styles/ and are compiled in this order. */
+@use 'styles/tokens';
+@use 'styles/base';
+@use 'styles/components';
+@use 'styles/layout';
+@use 'styles/features';
+@use 'styles/animations';
