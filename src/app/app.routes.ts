@@ -20,6 +20,9 @@ export const routes: Routes = [
   { path: 'assistance', title: 'Project Assistance', loadComponent: () => import('./features/assistance/assistance').then(m => m.Assistance) },
   { path: 'forgot-password', title: 'Forgot password', loadComponent: () => import('./features/authentication/auth').then(m => m.Forgot) },
   { path: 'pest-control', title: '7 Star Pest Control', loadComponent: () => import('./features/pest-control/pest-control').then(m => m.PestControl) },
+
+  
+  
   { path: '**', title: 'Not found', loadComponent: () => import('./features/contact/pages').then(m => m.NotFound) },
 
 ];

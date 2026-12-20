@@ -4,10 +4,12 @@ import { ApiService } from '../../core/api.service';
 import { Category, ProjectCard } from '../../core/models';
 import { ProjectCardComponent } from '../../shared/components/project-card';
 import { Reveal } from '../../shared/reveal';
+import { RecentProjects } from './recent-projects';
+
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, ProjectCardComponent, Reveal],
+  imports: [RouterLink, ProjectCardComponent, Reveal, RecentProjects],
   template: `
   <section class="hero">
     <div class="hero-bg" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span></div>
@@ -102,15 +104,7 @@ import { Reveal } from '../../shared/reveal';
         <div><span class="eyebrow">Fresh from the catalogue</span><h2>Recently added projects</h2><p>Complete packages with source code, reports, presentations and datasets.</p></div>
         <a class="link-arrow" routerLink="/projects">Browse all projects</a>
       </div>
-      @if (loading()) {
-        <div class="grid g3">@for (i of [1,2,3]; track i) {<div class="skeleton" style="height:360px"></div>}</div>
-      } @else if (error()) {
-        <div class="notice">Could not load projects. Make sure the API is running at <code>/api/v1</code>.</div>
-      } @else if (!latest().length) {
-        <div class="empty"><span class="icon-badge">📚</span><h3>No projects published yet</h3><p>Add projects from the admin area or run the demo seed script.</p></div>
-      } @else {
-        <div class="grid g3">@for (p of latest(); track p.id) {<app-project-card [p]="p"/>}</div>
-      }
+     <app-recent-projects />
     </div>
   </section>
 
@@ -213,4 +207,5 @@ export class Home {
     e.preventDefault();
     this.router.navigate(['/projects'], { queryParams: { q: q || null } });
   }
+  
 }
